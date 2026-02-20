@@ -1,0 +1,7 @@
+/*Add CSS styles here*/h1 {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* A cleaner look */
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #333; /* Dark gray for a professional feel */
+}
