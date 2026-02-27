@@ -3,7 +3,7 @@
     <head>                                                                                  <!--contains all behind-the-scenes setup for my page-->
         <meta charset="utf-8">                                                              <!--sets common character encoding-->
         <meta name="viewport" content="width=device-width">                                 <!--makes the webpage width match device screen width-->
-            <title>G575-Unit 2 Activity 5</title>                      <!--This is the metadata title-->
+            <title>G575-Unit 2 Activity 5</title>                                           <!--This is the metadata title-->
 
          <link rel="stylesheet" href="lib/dist/leaflet.css">                                <!--loads leaflet style sheet first, because that's our primary stylesheet-->
         
@@ -12,14 +12,12 @@
     </head>
 
     <body>
-        <h1>Wildfire Trends in the US (2017-2024)</h1>                                      <!--This is the title that appears on the page-->
+        <h1>Anatomy of a Midwest Fire Season</h1>                                           <!--This is the title that appears on the page-->
+        <h2>Wildfires Per Month in WI-2025</h2>
 
-         <div id="map" style="height: 500px;"></div>                                        <!--creates the map element and sets a height for it-->
+         <div id="map" style="height: 500px;"></div>
 
-        <div id="controls">
-            <input id="slider" type="range" min="2017" max="2024" step="1" value="2017">    <!--Sets up the slider and labels it to work with my JS script-->
-            <span id="year-label">2017</span>
-        </div>
+        <div id="panel"></div>
 
         <script type="text/javascript" src="lib/dist/leaflet-src.js"></script>              <!--links this to the leaflet src javascript file-->   
         
