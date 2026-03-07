@@ -17,12 +17,38 @@
 
          <div id="map" style="height: 500px;"></div>
 
-        <div id="panel"></div>
+        <div id="chart-container" style="width: 100%; height: 300px; margin-top: 20px;">    <!--creates my data chart element-->
+        <button id="reset-chart">Return to Statewide View</button>
+        <canvas id="fireChart"></canvas>
+        </div>
+
+        <div id="info-section"> <!--Info/Explanation content about Wisconsin's yearly fire cycle-->
+            <h3>Understanding Wisconsin's Fire Cycle</h3>
+
+            <div id="info-content">
+                <p>Spring is the most critical fire season in Wisconsin. Shortly after the snow disappears, a dry spring or even a few days in between rains can leave grasses, pine needles and leaf litter very dry, creating hazardous conditions. Warmer temperatures, low humidity and windy days coupled with many landowners conducting spring clean-up around their property by burning yard waste leads to the majority of wildfires.</p>
+        
+                <p>In the summer months, when vegetation is green and humidity is elevated, wildfires do not spread as quickly. However, long-term seasonal drought due to a lack of rain can occur and fire occurrence can spike. A common trend is to see fireworks and hot equipment causing many wildfires under these conditions.</p>
+        
+                <p>Similar to spring, in the fall when the trees lose their leaves and the ground cover is made up of dry, dead and loose material, wildfires again can be problematic. This critical time period is typically shorter than the spring season, but leaf burning is a common practice in the fall and cooler temperatures lead to outdoor warming fires.</p>
+        
+                <p>While the winter months typically bring snow, sometimes areas experience bare ground and with colder temperatures, many people use heat sources such as woodstoves or fireplaces. A common practice is to dispose of ashes in the wildland causing the unexpected wildfire. One might think the safest time to burn debris is when the ground is completely snow covered. While this is true in most cases, some debris fires can hold over and continue to burn for days, even weeks, long after the snow disappears. These fires can easily escape and ignite a wildfire.</p>
+        
+                <p>Wildfires pose an increasing threat to Wisconsinites’ health and well-being. As the yearly weather cycle shows the effects of climate change, summers grow hotter and drier. Wildfire smoke drifts across the state, both from domestic fires and from fires inside Canada. While the smoke cannot be stopped, it is worth knowing when we can expect to see more fires in our state. Fortunately, wildfires themselves aren’t posing the same burn threat to human settlement here as in other places at the moment. </p>
+            </div>
+        </div>
+
+        <div id="sources-section">
+        <p><b>Data Source:</b><a href="https://dnrmaps.wi.gov/wildfiredashboard/" target="_blank">Wisconsin Department of Natural Resources (DNR) - Wildfire Data (2025)</a></p>
+        <p><b>Text Source:</b> <a href="https://dnr.wisconsin.gov/topic/forestfire/seasonaltrends" target="_blank">WDNR Seasonal Fire Trends</a></p>
+        </div>
 
         <script type="text/javascript" src="lib/dist/leaflet-src.js"></script>              <!--links this to the leaflet src javascript file-->   
         
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>                       <!--links to chart.js, which I use for the data chart-->
 
         <script type="text/javascript" src="js/main.js"></script>                           <!--links to my main javascript page-->
+
     </body>
 </html>
 

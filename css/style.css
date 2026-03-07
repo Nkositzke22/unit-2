@@ -24,42 +24,94 @@ h2 {
 
 /*Position the slider panel relative to the map*/
 #map {    
-    height: 400px;    
-    width: 80%;
-    display: inline-block;
+    height: 500px;    
+    width: 100%;
+    display: block;
     }
 
-    #panel {    
-        width: 16%;    
-        padding: 20px;
-        display: inline-block;
-        vertical-align: top;
-        text-align: center;
-        line-height: 42px;
-    }
-
-#panel {
-    line-height: normal !important; 
+.sequence-control-container {
+    background: rgba(255, 255, 255, 0.9); 
+    padding: 10px; 
+    border: 2px solid rgba(0,0,0,0.2);
+    border-radius: 5px;
+    text-align: center;
 }
 
 .range-slider {
-    width: 100%;
-    display: block; /* Forces it to be on its own line */
-    margin-bottom: 15px;
+    width: 200px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto 10px auto;
 }
 
 .step {
-    width: 45%;
-    margin: 5px 2%;
-    padding: 5px;
+    width: 80px;
+    margin: 5px;
     cursor: pointer;
 }
 
 #year-label {
-    display: block; 
     margin-top: 15px;
-    font-size: 1.5em;
+    font-size: 1.2em;
     font-weight: bold;
     color: #ff7800; 
 }
+
+.legend-control-container {
+    background: rgba(255, 255, 255, 0.9); 
+    padding: 10px; 
+    border: 2px solid rgba(0,0,0,0.2);
+    border-radius: 5px;
+    text-align: center;
 }
+
+
+#info-section {
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto; 
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.9); 
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+#info-section h3 {
+    color: #ff7800; 
+    margin-top: 0;
+    text-align: left;
+}
+
+#info-content p {
+    text-indent: 40px;
+    margin-bottom: 15px;
+}
+
+#sources-section {
+    width: 90%;
+    max-width: 800px;
+    margin: 10px auto 40px auto; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 0.85em; 
+    color: #666; 
+    border-top: 1px solid #ddd; 
+    padding-top: 10px;
+}
+
+#sources-section p {
+    margin: 5px 0;
+}
+
+#sources-section a {
+    color: #ff7800; 
+    text-decoration: none;
+}
+
+#sources-section a:hover {
+    text-decoration: underline;
+}
+
+
